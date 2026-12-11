@@ -51,17 +51,17 @@ DigiKala – E-commerce Website
 
 A frontend web development project inspired by the DigiKala online shopping experience.
 
-🔗 View Project
+🔗 [View Project](https://github.com/pooyamehrabi/DigiKala)
 
 Smart-Track – Workforce & Asset Management
 
 A web-based project focused on workforce management, attendance tracking, and asset management interfaces.
 
-🔗 View Project
+🔗 [View Project](https://github.com/pooyamehrabi/Smart-Track)
 
 📫 Connect With Me
 
-* 💼 LinkedIn: Pooya Mehrabi
+* 💼 LinkedIn: [Pooya Mehrabi](https://www.linkedin.com/in/pooya-mehrabi)
 * 📧 Email: mehrabi.pooya@gmail.com
 * 💻 GitHub: pooyamehrabi
 
